@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khắc Dấu Rồng Vàng - Uy Tín & Đẳng Cấp</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fbf8eb',
+                            400: '#d4af37',
+                            500: '#c29b2b',
+                            600: '#a37c20',
+                            900: '#1a1405',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Tông nền Đen & Vàng chủ đạo */
+        body {
+            background-color: #050505;
+            color: #d1d1d1;
+        }
+
+        /* Họa tiết Rồng chìm từ file thiết kế */
+        .dragon-background {
+            background-image: linear-gradient(rgba(5, 5, 5, 0.9), rgba(5, 5, 5, 0.95)), 
+                              url('https://www.svgrepo.com/show/484814/dragon.svg');
+            background-size: 80% auto;
+            background-repeat: no-repeat;
+            background-position: center right;
+            background-attachment: fixed;
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(45deg, #a37c20, #d4af37, #f5efcd, #a37c20);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .card-service {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #1f1f1f;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .card-service:hover {
+            border-color: #d4af37;
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
+        }
+
+        .btn-premium {
+            background: linear-gradient(45deg, #a37c20, #d4af37);
+            color: white;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-premium:hover {
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+            transform: scale(1.02);
+        }
+
+        .contact-pulse {
+            animation: pulse-ring 1.5s infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 10px; }
+    </style>
+</head>
+<body class="font-sans antialiased dragon-background">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-black/80 backdrop-blur-lg border-b border-gold-900/40">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="w-12 h-12 border-2 border-gold-400 rounded-full flex items-center justify-center p-1">
+                    <i class="fa-solid fa-dragon text-gold-400 text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-serif text-2xl text-white font-bold tracking-tight">RỒNG VÀNG</h1>
+                    <p class="text-[9px] text-gold-500 font-bold tracking-[0.3em] uppercase">Khắc Dấu Doanh Nghiệp</p>
+                </div>
+            </div>
+            
+            <nav class="hidden lg:flex items-center space-x-10 text-xs font-bold tracking-widest text-gray-400 uppercase">
+                <a href="#trang-chu" class="hover:text-gold-400 transition-colors">Trang Chủ</a>
+                <a href="#dich-vu" class="hover:text-gold-400 transition-colors">Dịch Vụ</a>
+                <a href="#lien-he" class="hover:text-gold-400 transition-colors">Liên Hệ</a>
+                <a href="tel:0909995278" class="btn-premium px-6 py-2.5 rounded-full text-black">HOTLINE: 0909.995.278</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="trang-chu" class="relative py-24 lg:py-40 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 border border-gold-400/20 px-3 py-1 rounded-full mb-8">
+                    <span class="w-2 h-2 bg-gold-400 rounded-full animate-ping"></span>
+                    <span class="text-gold-400 text-[10px] font-bold uppercase tracking-widest">Phục vụ hơn 10.000 doanh nghiệp</span>
+                </div>
+                <h2 class="font-serif text-5xl md:text-7xl font-bold text-white mb-8 leading-[1.1]">
+                    Khắc Dấu <span class="text-gold-gradient">Tâm Huyết</span><br>
+                    <span class="italic text-4xl md:text-6xl text-gray-500">Chất lượng trường tồn</span>
+                </h2>
+                <p class="text-gray-400 text-lg md:text-xl mb-12 leading-relaxed max-w-2xl">
+                    Chuyên gia khắc dấu Laser CNC công nghệ mới nhất. Chúng tôi cam kết mặt dấu sắc nét, cán dấu Shiny chính hãng, bảo hành thay mực trọn đời.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="#dich-vu" class="btn-premium px-10 py-4 rounded-md font-bold text-lg">
+                        XEM MẪU DẤU
+                    </a>
+                    <a href="https://zalo.me/0909995278" target="_blank" class="border border-gray-700 hover:border-gold-400 text-white px-10 py-4 rounded-md font-bold text-lg transition-all flex items-center">
+                        <i class="fa-brands fa-whatsapp mr-2 text-gold-400"></i> CHÁT ZALO
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="dich-vu" class="py-32 px-6 bg-[#030303]">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col items-center mb-24">
+                <h3 class="font-serif text-4xl text-white font-bold mb-4">Dịch Vụ Tiêu Biểu</h3>
+                <div class="w-24 h-1 bg-gold-500"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Service 1: Dấu Tròn - IMAGE: hộp.jpeg -->
+                <div class="card-service group rounded-2xl overflow-hidden">
+                    <div class="h-72 overflow-hidden relative">
+                        <!-- Sử dụng file hộp.jpeg của anh -->
+                        <img src="hộp.jpeg" alt="Dấu tròn doanh nghiệp Shiny Rồng Vàng" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" onerror="this.src='https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&w=800&q=80'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="bg-gold-500 text-black text-[10px] font-bold px-3 py-1 rounded-sm uppercase tracking-widest">Phôi Shiny Cao Cấp</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-serif text-2xl text-white font-bold mb-4">Dấu Tròn Doanh Nghiệp</h4>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-8">
+                            Dấu pháp nhân cho công ty mới thành lập. Sử dụng phôi Shiny chính hãng, thiết kế chuẩn quy định pháp luật, mặt dấu sắc nét không lem mực.
+                        </p>
+                        <a href="tel:0909995278" class="text-gold-400 font-bold text-sm flex items-center group-hover:translate-x-3 transition-transform">
+                            BÁO GIÁ NHANH <i class="fa-solid fa-arrow-right-long ml-3"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Dấu Chức Danh -->
+                <div class="card-service rounded-2xl p-10 flex flex-col group">
+                    <div class="w-20 h-20 bg-gold-400/5 border border-gold-400/20 rounded-2xl flex items-center justify-center mb-10 text-gold-400 text-4xl group-hover:bg-gold-400 group-hover:text-black transition-all">
+                        <i class="fa-solid fa-signature"></i>
+                    </div>
+                    <h4 class="font-serif text-2xl text-white font-bold mb-4">Dấu Chức Danh & Tên</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Giúp bạn ký duyệt hồ sơ nhanh chóng và chuyên nghiệp. Đa dạng mẫu mã, font chữ hiện đại, mô phỏng chữ ký tay cực kỳ sống động.
+                    </p>
+                    <a href="tel:0903363763" class="text-gold-400 font-bold text-sm flex items-center group-hover:translate-x-3 transition-transform">
+                        XEM CÁC MẪU CHỮ <i class="fa-solid fa-arrow-right-long ml-3"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3: Dấu Hoàn Công -->
+                <div class="card-service rounded-2xl p-10 flex flex-col group">
+                    <div class="w-20 h-20 bg-gold-400/5 border border-gold-400/20 rounded-2xl flex items-center justify-center mb-10 text-gold-400 text-4xl group-hover:bg-gold-400 group-hover:text-black transition-all">
+                        <i class="fa-solid fa-building-circle-check"></i>
+                    </div>
+                    <h4 class="font-serif text-2xl text-white font-bold mb-4">Bản Vẽ Hoàn Công</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Phục vụ ngành xây dựng. Cán dấu bền bỉ, kích thước lớn theo yêu cầu. Mực chuyên dụng nhanh khô, bền màu trên mọi loại giấy.
+                    </p>
+                    <a href="tel:0909995278" class="text-gold-400 font-bold text-sm flex items-center group-hover:translate-x-3 transition-transform">
+                        TƯ VẤN KÍCH THƯỚC <i class="fa-solid fa-arrow-right-long ml-3"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="lien-he" class="bg-black border-t border-gold-900/30 pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-16 mb-24">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center space-x-4 mb-8">
+                        <i class="fa-solid fa-dragon text-gold-400 text-4xl"></i>
+                        <h5 class="font-serif text-3xl text-white font-bold">RỒNG VÀNG</h5>
+                    </div>
+                    <p class="text-gray-500 mb-8 max-w-md uppercase text-[11px] font-bold tracking-[0.2em] leading-loose">
+                        CÔNG TY TNHH TM DV KHẮC DẤU RỒNG VÀNG<br>
+                        MST: 0313363763 - Đại diện: Nguyễn Văn Sĩ
+                    </p>
+                    <div class="space-y-5 text-gray-400">
+                        <p class="flex items-start"><i class="fa-solid fa-location-dot text-gold-400 mt-1 mr-4"></i> 69/4 Nguyễn Khắc Nhu, P. Cô Giang, Q.1, TP.HCM</p>
+                        <p class="flex items-center"><i class="fa-solid fa-phone text-gold-400 mr-4"></i> 0909.995.278 - 0903.363.763</p>
+                        <p class="flex items-center"><i class="fa-solid fa-envelope text-gold-400 mr-4"></i> lienhe@khacdaurongvang.com</p>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-8 text-sm uppercase tracking-widest">Thời Gian Làm Việc</h5>
+                    <ul class="text-sm space-y-4">
+                        <li class="flex justify-between border-b border-gray-900 pb-2"><span>T2 - T6:</span> <span class="text-gold-400 font-bold">08:00 - 17:30</span></li>
+                        <li class="flex justify-between border-b border-gray-900 pb-2"><span>Thứ 7:</span> <span class="text-gold-400 font-bold">08:00 - 12:00</span></li>
+                        <li class="flex justify-between text-red-900"><span>Chủ nhật:</span> <span class="font-bold">Nghỉ</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-8 text-sm uppercase tracking-widest">Hỗ Trợ Nhanh</h5>
+                    <div class="flex flex-col space-y-4">
+                        <a href="https://zalo.me/0909995278" class="bg-blue-600/10 text-blue-500 px-6 py-3 rounded text-center font-bold hover:bg-blue-600 hover:text-white transition-all">NHẮN TIN ZALO</a>
+                        <a href="tel:0909995278" class="bg-gold-400/10 text-gold-400 px-6 py-3 rounded text-center font-bold hover:bg-gold-400 hover:text-black transition-all">GỌI HOTLINE</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center pt-12 border-t border-gray-900">
+                <p class="text-[10px] text-gray-700 font-bold tracking-[0.5em] uppercase">© 2024 KHẮC DẤU RỒNG VÀNG. BẢN QUYỀN ĐƯỢC BẢO HỘ.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Call Button -->
+    <div class="fixed bottom-6 right-6 z-[100] lg:hidden">
+        <a href="tel:0909995278" class="w-16 h-16 btn-premium contact-pulse rounded-full flex items-center justify-center text-3xl shadow-2xl">
+            <i class="fa-solid fa-phone-volume"></i>
+        </a>
+    </div>
+
+</body>
+</html>
